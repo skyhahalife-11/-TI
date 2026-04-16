@@ -1,0 +1,214 @@
+[
+  {
+    "id": "chenze",
+    "name": "陈泽型",
+    "subtitle": "控场大哥",
+    "tags": [
+      "兄弟局",
+      "压场",
+      "带节奏"
+    ],
+    "isHidden": false,
+    "shareTitle": "你不是在社交，你是在控场。",
+    "description": "你一进场就容易把气氛收拢到自己这边。不是话最多的那个，但永远是定调的那个。别人闹哄哄，你一个眼神下去，节奏就稳了。兄弟们出去叫你，不是因为你最强，是因为有你在场，大家才安心。",
+    "theme": {
+      "bgColor": "#131313",
+      "accentColor": "#F5C542",
+      "frameColor": "#2B2B2B",
+      "titleColor": "#FFFFFF",
+      "symbol": "👑",
+      "sprite": "/pixel/chenze.png"
+    }
+  },
+  {
+    "id": "wanzhu",
+    "name": "时尚顽主型",
+    "subtitle": "福顽少爷",
+    "tags": [
+      "高级感",
+      "精神贵族",
+      "福气体质"
+    ],
+    "isHidden": false,
+    "shareTitle": "不是装，是天生就比别人贵。",
+    "description": "你对「品味」有种说不清楚来源的执念。衣服不一定最贵，但绝对不会撞款。你不追流行，你在等流行追你。朋友圈里你转发的文章，永远比别人慢半拍发但精准戳中所有人。",
+    "theme": {
+      "bgColor": "#1a1408",
+      "accentColor": "#D4A843",
+      "frameColor": "#2d2010",
+      "titleColor": "#F5E6C8",
+      "symbol": "🎩",
+      "sprite": "/pixel/wanzhu.png"
+    }
+  },
+  {
+    "id": "guitar",
+    "name": "吉他张型",
+    "subtitle": "病娇艺术家",
+    "tags": [
+      "感受力强",
+      "情绪浓度高",
+      "MV感人生"
+    ],
+    "isHidden": false,
+    "shareTitle": "你不是emo，你是在以艺术家的方式活着。",
+    "description": "你的情绪有时候连自己都hold不住。一首歌能循环三小时，一条动态能回味三天。别人觉得你敏感，但你觉得只是别人太迟钝了。你的高光时刻总在凌晨，总在一个人的时候。",
+    "theme": {
+      "bgColor": "#1a0a14",
+      "accentColor": "#C0392B",
+      "frameColor": "#2d0a1e",
+      "titleColor": "#FFD6E0",
+      "symbol": "🎸",
+      "sprite": "/pixel/guitar.png"
+    }
+  },
+  {
+    "id": "huchenfeng",
+    "name": "户晨风型",
+    "subtitle": "价值审判官",
+    "tags": [
+      "判断力强",
+      "标准独特",
+      "逻辑碾压"
+    ],
+    "isHidden": false,
+    "shareTitle": "不是你在审判别人，是别人的行为太配被审判。",
+    "description": "你有一套完整的价值体系，且你对它非常有把握。看到某些行为，你脑子里会自动生成一个分，高的你欣赏，低的你鄙视——但你通常不说出来。你的沉默比别人的批评更有杀伤力。",
+    "theme": {
+      "bgColor": "#0d1017",
+      "accentColor": "#7EC8E3",
+      "frameColor": "#141b25",
+      "titleColor": "#E8F4FD",
+      "symbol": "⚖️",
+      "sprite": "/pixel/huchenfeng.png"
+    }
+  },
+  {
+    "id": "kaoyan",
+    "name": "考研卡尔型",
+    "subtitle": "燃尽苦学家",
+    "tags": [
+      "意志力极强",
+      "自律断层",
+      "目标感"
+    ],
+    "isHidden": false,
+    "shareTitle": "你不是卷，你是在用努力和命运对赌。",
+    "description": "你进入状态之后是真的进入状态——计划表贴满桌，手机扔床底，凌晨两点翻书翻到腿麻。但问题是你的状态有时候会戛然而止，然后你要花三天重新把自己调回来。",
+    "theme": {
+      "bgColor": "#0e1118",
+      "accentColor": "#E8D44D",
+      "frameColor": "#1a1e2d",
+      "titleColor": "#FFFDE7",
+      "symbol": "📚",
+      "sprite": "/pixel/kaoyan.png"
+    }
+  },
+  {
+    "id": "tafi",
+    "name": "永雏塔菲型",
+    "subtitle": "萌系高攻体",
+    "tags": [
+      "外表软",
+      "内核硬",
+      "攻击力隐藏"
+    ],
+    "isHidden": false,
+    "shareTitle": "你的可爱是真的，你的毒舌也是真的。",
+    "description": "你看起来软乎乎没什么攻击性，但跟你熟了之后的朋友都知道你嘴里随时能出一句话直接让人当场死亡。你没有恶意，但你也没有滤镜。你只是太真实了。",
+    "theme": {
+      "bgColor": "#160d1a",
+      "accentColor": "#C77DFF",
+      "frameColor": "#220d2e",
+      "titleColor": "#F3E8FF",
+      "symbol": "🎀",
+      "sprite": "/pixel/tafi.png"
+    }
+  },
+  {
+    "id": "feng",
+    "name": "峰哥型",
+    "subtitle": "江湖冒险王",
+    "tags": [
+      "闯劲足",
+      "随遇而安",
+      "江湖气"
+    ],
+    "isHidden": false,
+    "shareTitle": "哪里有故事，你就往哪里走。",
+    "description": "你不是没有规划，是你的规划是「走一步看一步」。别人觉得你乱，但你有种奇怪的能力：在混沌里总能找到出路。你的故事最多，你的坑也踩得最多，但你从来没怕过。",
+    "theme": {
+      "bgColor": "#0d1208",
+      "accentColor": "#8B9B44",
+      "frameColor": "#141e0a",
+      "titleColor": "#F0F4DA",
+      "symbol": "⚔️",
+      "sprite": "/pixel/feng.png"
+    }
+  },
+  {
+    "id": "yangdaniu",
+    "name": "杨大牛型",
+    "subtitle": "家庭剧场统治者",
+    "tags": [
+      "烟火气",
+      "家庭感",
+      "情绪稳定"
+    ],
+    "isHidden": false,
+    "shareTitle": "你不追风口，你经营的是自己的小日子。",
+    "description": "你的幸福感来源于具体的东西：一顿饭，一个人，一桌菜。你不爱宏大叙事，你爱的是生活本身的质感。别人觉得你没野心，但你觉得把眼前这点事情做好，已经挺难了。",
+    "theme": {
+      "bgColor": "#130a08",
+      "accentColor": "#C0522B",
+      "frameColor": "#220f0a",
+      "titleColor": "#FDEBD0",
+      "symbol": "🍜",
+      "sprite": "/pixel/yangdaniu.png"
+    }
+  },
+  {
+    "id": "laoba",
+    "name": "老八型",
+    "subtitle": "远古抽象皇帝",
+    "tags": [
+      "精神污染",
+      "古早抽象",
+      "彩蛋"
+    ],
+    "isHidden": true,
+    "hiddenCondition": "laoba_easter >= 3",
+    "shareTitle": "你不是普通池，你是彩蛋池。恭喜，你是远古抽象皇帝。",
+    "description": "你身上有一种很难描述的气质——说不上哪里不对劲，但就是和正常人有点不一样。你的脑子里住着一些普通人看不懂的逻辑。但这不是缺点，这是老八血统的认证。",
+    "theme": {
+      "bgColor": "#0a0d08",
+      "accentColor": "#8B9B44",
+      "frameColor": "#0f1a0a",
+      "titleColor": "#D4EDDA",
+      "symbol": "👁️",
+      "sprite": "/pixel/laoba.png"
+    }
+  },
+  {
+    "id": "sakee",
+    "name": "Sakee型",
+    "subtitle": "开火神经刀",
+    "tags": [
+      "突然爆裂",
+      "神经刀",
+      "彩蛋"
+    ],
+    "isHidden": true,
+    "hiddenCondition": "sakee_easter >= 3",
+    "shareTitle": "你不是情绪化，你只是开火速度比别人快。",
+    "description": "你的反应速度和别人不在一个频道上。别人还在思考要不要说，你已经说完了。别人还在犹豫，你已经做了。你不是不理智，你只是在自己的逻辑里非常理智。",
+    "theme": {
+      "bgColor": "#130008",
+      "accentColor": "#FF2D55",
+      "frameColor": "#220010",
+      "titleColor": "#FFE4EC",
+      "symbol": "⚡",
+      "sprite": "/pixel/sakee.png"
+    }
+  }
+]

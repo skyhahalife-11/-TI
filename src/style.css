@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── 全局重置 ── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body, #app {
+  margin: 0;
+  padding: 0;
+  min-height: 100dvh;
+}
+
+html {
+  background: #0a0a0f;
+  color: #e0e0e8;
+  font-family: 'Noto Sans SC', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── 像素风全局工具类 ── */
+@layer components {
+  /* 像素感边框面板 */
+  .pixel-panel {
+    @apply border-2 relative;
+    border-color: var(--accent, #F5C542);
+    box-shadow: 4px 4px 0px rgba(0,0,0,0.9), inset 0 0 0 1px rgba(255,255,255,0.04);
+  }
+
+  /* 像素按钮（空心） */
+  .pixel-btn {
+    @apply font-pixel text-xs px-5 py-3 border-2 cursor-pointer
+           transition-all duration-75 select-none inline-block;
+    border-color: var(--accent, #F5C542);
+    color: var(--accent, #F5C542);
+    background: transparent;
+    box-shadow: 3px 3px 0px var(--accent, #F5C542);
+  }
+  .pixel-btn:hover  { transform: translate(1px, 1px); box-shadow: 2px 2px 0px var(--accent, #F5C542); }
+  .pixel-btn:active { transform: translate(3px, 3px); box-shadow: none; }
+
+  /* 像素按钮（实心） */
+  .pixel-btn-filled {
+    @apply pixel-btn;
+    background: var(--accent, #F5C542);
+    color: #0a0a0f;
+  }
+  .pixel-btn-filled:hover { filter: brightness(1.12); }
+
+  /* RPG 风格进度条 */
+  .pixel-progress-bar {
+    @apply h-3 w-full relative overflow-hidden;
+    background: #1a1a2e;
+    border: 2px solid #2a2a3d;
+  }
+  .pixel-progress-fill {
+    @apply h-full transition-all duration-300;
+    background: repeating-linear-gradient(
+      90deg,
+      var(--accent, #F5C542) 0px, var(--accent, #F5C542) 6px,
+      rgba(0,0,0,0.25) 6px, rgba(0,0,0,0.25) 8px
+    );
+  }
+
+  /* 扫描线叠加 */
+  .scanlines::after {
+    content: '';
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      0deg, transparent 0px, transparent 3px,
+      rgba(0,0,0,0.1) 3px, rgba(0,0,0,0.1) 4px
+    );
+    z-index: 1;
+  }
+
+  /* 像素噪点背景 */
+  .pixel-noise::before {
+    content: '';
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size: 128px 128px;
+    z-index: 0;
+  }
+
+  /* 像素标签 */
+  .pixel-tag {
+    @apply font-pixel border inline-block;
+    padding: 4px 8px;
+    font-size: 8px;
+    border-color: var(--accent, #F5C542);
+    color: var(--accent, #F5C542);
+    background: rgba(0,0,0,0.4);
+  }
+}
+
+/* ── 页面切换动画 ── */
+.page-enter-active, .page-leave-active {
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+.page-enter-from { opacity: 0; transform: translateY(6px); }
+.page-leave-to   { opacity: 0; transform: translateY(-6px); }

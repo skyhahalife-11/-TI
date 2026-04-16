@@ -1,0 +1,564 @@
+[
+  {
+    "id": "q001",
+    "title": "朋友圈里突然有人发了一条很奇怪的动态，你的第一反应是？",
+    "options": [
+      {
+        "id": "A",
+        "text": "默默点进主页，把来龙去脉全搞清楚再说",
+        "weights": {
+          "huchenfeng": 3,
+          "chenze": 1
+        }
+      },
+      {
+        "id": "B",
+        "text": "直接私信问他，开门见山",
+        "weights": {
+          "chenze": 3,
+          "feng": 1
+        }
+      },
+      {
+        "id": "C",
+        "text": "截图发给好友，开始分析",
+        "weights": {
+          "tafi": 2,
+          "wanzhu": 2
+        }
+      },
+      {
+        "id": "D",
+        "text": "无所谓，各人有各人的事",
+        "weights": {
+          "yangdaniu": 3,
+          "kaoyan": 1
+        }
+      },
+      {
+        "id": "E",
+        "text": "评论区来一句让全场窒息的回复",
+        "weights": {
+          "sakee": 3,
+          "guitar": 1
+        },
+        "easterTag": "sakee"
+      }
+    ]
+  },
+  {
+    "id": "q002",
+    "title": "你在一个陌生的饭局上，大家都不认识，你会怎么做？",
+    "options": [
+      {
+        "id": "A",
+        "text": "找个位子坐下，等局势明朗再出手",
+        "weights": {
+          "chenze": 3,
+          "huchenfeng": 2
+        }
+      },
+      {
+        "id": "B",
+        "text": "先把每个人的背景大致摸清楚",
+        "weights": {
+          "wanzhu": 2,
+          "huchenfeng": 2
+        }
+      },
+      {
+        "id": "C",
+        "text": "主动开话题，把气氛带起来",
+        "weights": {
+          "tafi": 2,
+          "feng": 2
+        }
+      },
+      {
+        "id": "D",
+        "text": "管好自己那份菜，不打扰别人",
+        "weights": {
+          "yangdaniu": 3,
+          "kaoyan": 1
+        }
+      },
+      {
+        "id": "E",
+        "text": "说了好几句没人接，直接进入独自欣赏食物模式",
+        "weights": {
+          "guitar": 3,
+          "laoba": 2
+        },
+        "easterTag": "laoba"
+      }
+    ]
+  },
+  {
+    "id": "q003",
+    "title": "你最近刷到一个热点，跟你完全相反的观点，你会？",
+    "options": [
+      {
+        "id": "A",
+        "text": "懒得搭理，这种人说不清楚",
+        "weights": {
+          "huchenfeng": 3,
+          "chenze": 1
+        }
+      },
+      {
+        "id": "B",
+        "text": "写一条长评，逻辑严密地拆解他",
+        "weights": {
+          "huchenfeng": 2,
+          "kaoyan": 2
+        }
+      },
+      {
+        "id": "C",
+        "text": "截图发给朋友骂两句就算了",
+        "weights": {
+          "tafi": 3,
+          "wanzhu": 1
+        }
+      },
+      {
+        "id": "D",
+        "text": "直接点进去开骂，理智上线前先过嘴瘾",
+        "weights": {
+          "sakee": 3,
+          "feng": 1
+        },
+        "easterTag": "sakee"
+      },
+      {
+        "id": "E",
+        "text": "收藏起来，以后写东西用得到",
+        "weights": {
+          "guitar": 2,
+          "wanzhu": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "q004",
+    "title": "周五下班/放学，你最理想的状态是？",
+    "options": [
+      {
+        "id": "A",
+        "text": "一个人窝在家里，什么都不用管",
+        "weights": {
+          "guitar": 3,
+          "kaoyan": 1
+        }
+      },
+      {
+        "id": "B",
+        "text": "约上三五好友，随便去哪吃顿好的",
+        "weights": {
+          "yangdaniu": 3,
+          "chenze": 1
+        }
+      },
+      {
+        "id": "C",
+        "text": "出去浪，不知道去哪但绝对不能在家",
+        "weights": {
+          "feng": 3,
+          "sakee": 1
+        }
+      },
+      {
+        "id": "D",
+        "text": "把这周没完成的事情补一补",
+        "weights": {
+          "kaoyan": 3,
+          "huchenfeng": 1
+        }
+      },
+      {
+        "id": "E",
+        "text": "找个小众餐厅，精心安排一顿有仪式感的饭",
+        "weights": {
+          "wanzhu": 3,
+          "tafi": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "q005",
+    "title": "你在群里分享了一个东西，结果没人回应，你会？",
+    "options": [
+      {
+        "id": "A",
+        "text": "无所谓，本来就是随手发的",
+        "weights": {
+          "yangdaniu": 3,
+          "feng": 1
+        }
+      },
+      {
+        "id": "B",
+        "text": "有点失落，但不会说出来",
+        "weights": {
+          "guitar": 3,
+          "kaoyan": 1
+        }
+      },
+      {
+        "id": "C",
+        "text": "@某人 说，你来看一下这个",
+        "weights": {
+          "chenze": 3,
+          "tafi": 1
+        }
+      },
+      {
+        "id": "D",
+        "text": "自己回复自己，继续分析",
+        "weights": {
+          "laoba": 3,
+          "huchenfeng": 1
+        },
+        "easterTag": "laoba"
+      },
+      {
+        "id": "E",
+        "text": "算了，这群没救了，退了",
+        "weights": {
+          "sakee": 2,
+          "huchenfeng": 2
+        },
+        "easterTag": "sakee"
+      }
+    ]
+  },
+  {
+    "id": "q006",
+    "title": "你的好友跟你说他失恋了，你第一句话是？",
+    "options": [
+      {
+        "id": "A",
+        "text": "来，说说，从头说",
+        "weights": {
+          "chenze": 2,
+          "tafi": 2
+        }
+      },
+      {
+        "id": "B",
+        "text": "你没问题的，这段感情你付出很多",
+        "weights": {
+          "yangdaniu": 3,
+          "guitar": 1
+        }
+      },
+      {
+        "id": "C",
+        "text": "分了就分了，你本来就比他/她值钱",
+        "weights": {
+          "tafi": 3,
+          "chenze": 1
+        }
+      },
+      {
+        "id": "D",
+        "text": "分析一下对方是哪里的问题",
+        "weights": {
+          "huchenfeng": 3,
+          "kaoyan": 1
+        }
+      },
+      {
+        "id": "E",
+        "text": "说一句让他/她笑出来的话",
+        "weights": {
+          "feng": 3,
+          "wanzhu": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "q007",
+    "title": "你对「努力」这件事的看法更接近哪一条？",
+    "options": [
+      {
+        "id": "A",
+        "text": "努力是底线，不努力连资格都没有",
+        "weights": {
+          "kaoyan": 3,
+          "huchenfeng": 1
+        }
+      },
+      {
+        "id": "B",
+        "text": "努力很重要，但方向比努力更重要",
+        "weights": {
+          "wanzhu": 2,
+          "huchenfeng": 2
+        }
+      },
+      {
+        "id": "C",
+        "text": "我努力是为了让生活好一点，不是为了赢谁",
+        "weights": {
+          "yangdaniu": 3,
+          "guitar": 1
+        }
+      },
+      {
+        "id": "D",
+        "text": "努力的定义因人而异，我的努力跟你的不一样",
+        "weights": {
+          "guitar": 2,
+          "feng": 2
+        }
+      },
+      {
+        "id": "E",
+        "text": "不努力也能活着，挺好的",
+        "weights": {
+          "laoba": 3,
+          "feng": 1
+        },
+        "easterTag": "laoba"
+      }
+    ]
+  },
+  {
+    "id": "q008",
+    "title": "你看到有人在网上被骂，而且你觉得他被骂得有点冤，你会？",
+    "options": [
+      {
+        "id": "A",
+        "text": "帮他说两句，说完就走",
+        "weights": {
+          "chenze": 2,
+          "feng": 2
+        }
+      },
+      {
+        "id": "B",
+        "text": "写一篇长文，有理有据地还他清白",
+        "weights": {
+          "kaoyan": 2,
+          "huchenfeng": 2
+        }
+      },
+      {
+        "id": "C",
+        "text": "看看再说，冤不冤还不一定",
+        "weights": {
+          "huchenfeng": 3,
+          "wanzhu": 1
+        }
+      },
+      {
+        "id": "D",
+        "text": "反骂回去，对方骂的什么玩意儿",
+        "weights": {
+          "sakee": 3,
+          "tafi": 1
+        },
+        "easterTag": "sakee"
+      },
+      {
+        "id": "E",
+        "text": "私信他，说「你没事吧」",
+        "weights": {
+          "guitar": 3,
+          "yangdaniu": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "q009",
+    "title": "你一个人吃饭的时候，你最可能在干什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "看视频/刷剧，完全沉浸",
+        "weights": {
+          "guitar": 2,
+          "tafi": 2
+        }
+      },
+      {
+        "id": "B",
+        "text": "思考最近的某件事，一直在想",
+        "weights": {
+          "kaoyan": 2,
+          "huchenfeng": 2
+        }
+      },
+      {
+        "id": "C",
+        "text": "什么都不干，就好好吃饭",
+        "weights": {
+          "yangdaniu": 3,
+          "chenze": 1
+        }
+      },
+      {
+        "id": "D",
+        "text": "刷手机，但没有目的地刷",
+        "weights": {
+          "feng": 2,
+          "wanzhu": 2
+        }
+      },
+      {
+        "id": "E",
+        "text": "自言自语，和自己分析今天发生的事",
+        "weights": {
+          "laoba": 3,
+          "guitar": 1
+        },
+        "easterTag": "laoba"
+      }
+    ]
+  },
+  {
+    "id": "q010",
+    "title": "你对「钱」的态度更接近哪个？",
+    "options": [
+      {
+        "id": "A",
+        "text": "钱是工具，花在刀刃上就行",
+        "weights": {
+          "chenze": 2,
+          "huchenfeng": 2
+        }
+      },
+      {
+        "id": "B",
+        "text": "钱要攒，生活有保障才有底气",
+        "weights": {
+          "kaoyan": 3,
+          "yangdaniu": 1
+        }
+      },
+      {
+        "id": "C",
+        "text": "好东西值得花，高性价比很重要",
+        "weights": {
+          "wanzhu": 3,
+          "tafi": 1
+        }
+      },
+      {
+        "id": "D",
+        "text": "有就花，没了再说，活在当下",
+        "weights": {
+          "feng": 3,
+          "sakee": 1
+        }
+      },
+      {
+        "id": "E",
+        "text": "钱没了可以再赚，开心最重要",
+        "weights": {
+          "guitar": 2,
+          "yangdaniu": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "q011",
+    "title": "有人当面质疑你，说你做的东西不行，你会？",
+    "options": [
+      {
+        "id": "A",
+        "text": "问他哪里不行，要具体",
+        "weights": {
+          "chenze": 2,
+          "huchenfeng": 2
+        }
+      },
+      {
+        "id": "B",
+        "text": "表面冷静，心里已经开始反驳",
+        "weights": {
+          "huchenfeng": 3,
+          "kaoyan": 1
+        }
+      },
+      {
+        "id": "C",
+        "text": "笑一笑，你说得对，然后继续做自己的",
+        "weights": {
+          "wanzhu": 3,
+          "yangdaniu": 1
+        }
+      },
+      {
+        "id": "D",
+        "text": "你不行你来？",
+        "weights": {
+          "sakee": 3,
+          "chenze": 1
+        },
+        "easterTag": "sakee"
+      },
+      {
+        "id": "E",
+        "text": "认真听完，思考他说的是否有道理",
+        "weights": {
+          "kaoyan": 2,
+          "guitar": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "q012",
+    "title": "你最近的状态用哪句话来形容最准？",
+    "options": [
+      {
+        "id": "A",
+        "text": "稳住，一切都在计划里",
+        "weights": {
+          "chenze": 3,
+          "kaoyan": 1
+        }
+      },
+      {
+        "id": "B",
+        "text": "有点累，但还没到放弃的地步",
+        "weights": {
+          "kaoyan": 3,
+          "guitar": 1
+        }
+      },
+      {
+        "id": "C",
+        "text": "随意，想到什么做什么",
+        "weights": {
+          "feng": 3,
+          "yangdaniu": 1
+        }
+      },
+      {
+        "id": "D",
+        "text": "感觉有点游离，没特别想做的事",
+        "weights": {
+          "guitar": 2,
+          "laoba": 2
+        },
+        "easterTag": "laoba"
+      },
+      {
+        "id": "E",
+        "text": "很好，今天刚解决了一个困扰我很久的问题",
+        "weights": {
+          "huchenfeng": 2,
+          "wanzhu": 2
+        }
+      }
+    ]
+  }
+]
